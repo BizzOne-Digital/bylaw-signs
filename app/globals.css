@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+:root {
+  --navy: #0b2b67;
+  --royal: #1f4e9e;
+  --red: #f20d16;
+  --dark-navy: #071b3d;
+  --white: #ffffff;
+  --bg-soft: #f5f7fa;
+  --bg-light-blue: #edf3fa;
+  --border: #dce3ec;
+  --text: #172033;
+}
+
+@theme inline {
+  --color-navy: var(--navy);
+  --color-royal: var(--royal);
+  --color-red: var(--red);
+  --color-dark-navy: var(--dark-navy);
+  --color-bg-soft: var(--bg-soft);
+  --color-bg-light-blue: var(--bg-light-blue);
+  --color-border: var(--border);
+  --color-text: var(--text);
+  --font-heading: var(--font-heading);
+  --font-body: var(--font-body);
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+body {
+  background: var(--white);
+  color: var(--text);
+  font-family: var(--font-body), Arial, Helvetica, sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading), Arial, Helvetica, sans-serif;
+}
+
+::selection {
+  background: var(--red);
+  color: #fff;
+}
+
+*:focus-visible {
+  outline: 2px solid var(--red);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+.container-px {
+  padding-left: 1.25rem;
+  padding-right: 1.25rem;
+}
+
+@media (min-width: 768px) {
+  .container-px {
+    padding-left: 2rem;
+    padding-right: 2rem;
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
