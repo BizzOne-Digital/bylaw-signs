@@ -15,11 +15,9 @@ export const footerQuickLinks = [
 ];
 
 export const footerProductLinks = [
-  { label: "Parking Signs", href: "/shop?category=Parking" },
-  { label: "Private Property", href: "/shop?category=Private+Property" },
-  { label: "Fire Route", href: "/shop?category=Fire+Route" },
-  { label: "Safety", href: "/shop?category=Safety" },
   { label: "Custom Signs", href: "/shop?category=Custom+Signs" },
+  { label: "Property Management", href: "/shop?category=Property+Management" },
+  { label: "Parking Signs", href: "/shop?category=Parking" },
 ];
 
 export const companyInfo = {

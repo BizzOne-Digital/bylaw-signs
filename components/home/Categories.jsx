@@ -1,46 +1,28 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { ParkingSquare, Home, FlameKindling, ShieldAlert, Building2, PenTool, ArrowRight } from "lucide-react";
+import { ParkingSquare, Building2, PenTool, ArrowRight } from "lucide-react";
 import Container from "@/components/ui/Container";
 import SectionHeading from "@/components/ui/SectionHeading";
 
 const items = [
   {
-    icon: ParkingSquare,
-    title: "Parking Signs",
-    description: "No parking, reserved and visitor parking signage.",
-    href: "/shop?category=Parking",
-  },
-  {
-    icon: Home,
-    title: "Private Property Signs",
-    description: "Protect boundaries and enforce access rules.",
-    href: "/shop?category=Private+Property",
-  },
-  {
-    icon: FlameKindling,
-    title: "Fire Route Signs",
-    description: "Keep fire access lanes clear and compliant.",
-    href: "/shop?category=Fire+Route",
-  },
-  {
-    icon: ShieldAlert,
-    title: "Safety & Compliance Signs",
-    description: "Speed limits, safety notices and more.",
-    href: "/shop?category=Safety",
+    icon: PenTool,
+    title: "Custom Signs",
+    description: "Metal cutout logos, address numbers and door hardware plates, built to order.",
+    href: "/shop?category=Custom+Signs",
   },
   {
     icon: Building2,
     title: "Property Management Signs",
-    description: "Signage built for managed properties.",
+    description: "Directional, amenity and suite signage built for managed properties.",
     href: "/shop?category=Property+Management",
   },
   {
-    icon: PenTool,
-    title: "Custom Signs",
-    description: "Your wording, size and layout, built to order.",
-    href: "/shop?category=Custom+Signs",
+    icon: ParkingSquare,
+    title: "Parking Signs",
+    description: "Exit signage, safety notices and convex mirrors for parking levels.",
+    href: "/shop?category=Parking",
   },
 ];
 

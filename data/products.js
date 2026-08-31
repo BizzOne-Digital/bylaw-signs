@@ -1,82 +1,101 @@
 export const categories = [
   "All Signs",
-  "Parking",
-  "Private Property",
-  "Fire Route",
-  "Safety",
-  "Property Management",
   "Custom Signs",
+  "Property Management",
+  "Parking",
 ];
 
 export const products = [
   {
-    slug: "no-parking-any-time",
-    title: "No Parking Any Time",
+    slug: "door-escutcheon-metal-plates",
+    title: "Door Escutcheon Metal Plates",
+    category: "Custom Signs",
+    description:
+      "Custom cut brushed metal escutcheon plates with unit numbers and precision hardware cutouts, built to match your door hardware exactly.",
+    image: "/clint1.jpg",
+  },
+  {
+    slug: "metal-cutout-address-numbers",
+    title: "Metal Cutout Address Numbers",
+    category: "Custom Signs",
+    description:
+      "Dimensional brushed metal address numbers for building exteriors, giving properties a clean, premium identification sign.",
+    image: "/clint2.jpg",
+  },
+  {
+    slug: "metal-cutout-logos",
+    title: "Metal Cutout Logos",
+    category: "Custom Signs",
+    description:
+      "Precision-cut mirror-finish metal logo signs for lobbies, feature walls and building branding.",
+    image: "/clint3.jpg",
+  },
+  {
+    slug: "elevator-exit-suite-directionals",
+    title: "Elevator Exit Suite Directionals",
+    category: "Property Management",
+    description:
+      "Directional wayfinding signs marking suite ranges near elevators and exits, keeping visitors and residents moving with confidence.",
+    image: "/clint4.jpg",
+  },
+  {
+    slug: "elevator-exit-suite-directionals-braille",
+    title: "Elevator Exit Suite Directionals with Braille",
+    category: "Property Management",
+    description:
+      "Accessible directional signage with raised text and Braille, supporting compliant wayfinding near elevators and exits.",
+    image: "/clint5.jpg",
+  },
+  {
+    slug: "amenity-name-plate-sign",
+    title: "Amenity Plastic Name Plate Sign",
+    category: "Property Management",
+    description:
+      "Professional brushed name plate signage for offices, suites and amenity spaces, custom engraved with names and titles.",
+    image: "/clint6.jpg",
+  },
+  {
+    slug: "amenity-conference-room-sign",
+    title: "Amenity Plastic Conference Room Sign",
+    category: "Property Management",
+    description:
+      "Polished gold-tone room identification sign, ideal for conference rooms, offices and shared amenity spaces.",
+    image: "/clint7.jpg",
+  },
+  {
+    slug: "parking-level-exit-safety-sign",
+    title: "Parking Level Exit & Vehicle Safety Sign",
     category: "Parking",
     description:
-      "A clear, high-visibility sign restricting parking at all times, ideal for laneways, fire access routes and private driveways.",
-    image: "/img1.png",
+      "Combined exit and vehicle safety notice sign for parking levels, reminding drivers to stay alert and secure their vehicles.",
+    image: "/clint8.jpg",
   },
   {
-    slug: "reserved-parking",
-    title: "Reserved Parking",
+    slug: "parking-level-convex-mirror",
+    title: "Parking Level Convex Safety Mirror",
     category: "Parking",
     description:
-      "Designate specific parking spots for staff, tenants or visitors with a professional reserved parking sign.",
-    image: "/img2.png",
+      "Wide-angle convex safety mirror for parking levels and garages, improving visibility around blind corners.",
+    image: "/clint9.jpg",
   },
   {
-    slug: "visitor-parking",
-    title: "Visitor Parking",
+    slug: "parking-level-exit-signage-set",
+    title: "Parking Level Exit Signage Set",
     category: "Parking",
     description:
-      "Direct guests and visitors to designated parking areas with a clean, easy-to-read visitor parking sign.",
-    image: "/img3.png",
-  },
-  {
-    slug: "private-property",
-    title: "Private Property",
-    category: "Private Property",
-    description:
-      "Establish clear property boundaries and deter unauthorized use with a durable private property sign.",
-    image: "/img4.png",
-  },
-  {
-    slug: "unauthorized-vehicles-towed",
-    title: "Unauthorized Vehicles Will Be Towed",
-    category: "Private Property",
-    description:
-      "Protect private parking areas by clearly stating tow-away enforcement for unauthorized vehicles.",
-    image: "/img5.png",
-  },
-  {
-    slug: "fire-route-no-parking",
-    title: "Fire Route – No Parking",
-    category: "Fire Route",
-    description:
-      "Keep fire access routes clear and compliant with municipal bylaws using a standard fire route sign.",
-    image: "/img6.png",
-  },
-  {
-    slug: "speed-limit-10",
-    title: "Speed Limit 10 km/h",
-    category: "Safety",
-    description:
-      "Help manage vehicle speed within parking areas and private roadways with clear speed limit signage.",
-    image: "/img7.png",
-  },
-  {
-    slug: "speed-limit-15",
-    title: "Speed Limit 15 km/h",
-    category: "Safety",
-    description:
-      "Improve pedestrian and vehicle safety in commercial and residential properties with visible speed control signs.",
-    image: "/img8.png",
+      "A full set of directional exit signs for stairwells and parking levels, available in multiple arrow and orientation configurations.",
+    image: "/clint10.jpg",
   },
 ];
 
 export const sizeOptions = ["Small", "Medium", "Large", "Custom"];
-export const materialOptions = ["Aluminum", "Coroplast", "Custom"];
+export const materialOptions = [
+  "Aluminum",
+  "Stainless Steel",
+  "Brass",
+  "Coroplast",
+  "Custom",
+];
 
 export function getProductBySlug(slug) {
   return products.find((p) => p.slug === slug);
